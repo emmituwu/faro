@@ -16,7 +16,7 @@ const Footer = () => (
       </div>
 
       <a
-        href="https://github.com/emmituwu/awwwards"
+        href="https://github.com/emmituwu/faro"
         className="inline-flex items-center gap-2 text-sm text-paper/70 transition-colors hover:text-lamp"
       >
         <FaGithub aria-hidden="true" /> Ver el código
